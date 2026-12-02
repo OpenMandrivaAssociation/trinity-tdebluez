@@ -15,10 +15,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	TDE Bluetooth Framework
 Group:		Applications/Multimedia
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
